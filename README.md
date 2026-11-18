@@ -12,9 +12,10 @@ ENTBAH is the web interface of my master's thesis work on AI-based classroom beh
 
 - Attendance and attention monitoring
 - Student behavior analysis
-- Indicators of students who may need support<img width="846" height="411" alt="لقطة شاشة 2026-11-18 151100" src="https://github.com/user-attachments/assets/e1163fb4-b14a-4586-a6e5-5e41a7df24fd" />
-<img width="839" height="401" alt="لقطة شاشة 2026-11-18 151017" src="https://github.com/user-attachments/assets/a6e9974d-2674-4713-9204-86963edefa44" />
-<img width="756" height="364" alt="لقطة شاشة 2026-11-18 150952" src="https://github.com/user-attachments/assets/2cdaa362-7908-4fcb-8f94-65978d8aeed4" />
+- Indicators of students who may need support![Uploading لقطة شاشة 2026-11-18 151100.png…]()
+<img width="839" height="401" alt="لقطة شاشة 2026-11-18 151017" src="https://github.com/user-attachments/assets/4197a16a-ee28-4de9-b69f-daa2ae3ef3e5" />
+<img width="756" height="364" alt="لقطة شاشة 2026-11-18 150952" src="https://github.com/user-attachments/assets/282105c6-fa49-476d-8fb5-5ef41e4338dd" />
+
 
 
 
