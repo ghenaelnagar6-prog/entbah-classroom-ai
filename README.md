@@ -10,22 +10,49 @@ ENTBAH is the web interface of my master's thesis work on AI-based classroom beh
 
 ## What it shows
 
-<img width="756" height="364" alt="لقطة شاشة 2026-11-18 150952" src="https://github.com/user-attachments/assets/89a4233d-ae05-40e4-8cb6-83ec3b7628f6" />
-<img width="839" height="401" alt="لقطة شاشة 2026-11-18 151017" src="https://github.com/user-attachments/assets/6841c40a-a58a-4088-b41e-84eddc6e128f" />
-<img width="846" height="411" alt="لقطة شاشة 2026-11-18 151100" src="https://github.com/user-attachments/assets/06c2aea6-9a32-4567-962a-c164aa605370" />
+<p align="center">
+  <img width="420" alt="ENTBAH logo" src="https://github.com/user-attachments/assets/89a4233d-ae05-40e4-8cb6-83ec3b7628f6" />
+</p>
+
+**Organization overview dashboard**
+
+<img width="839" alt="Organization overview dashboard" src="https://github.com/user-attachments/assets/6841c40a-a58a-4088-b41e-84eddc6e128f" />
+
+**Classroom monitoring view**
+
+<img width="846" alt="Classroom monitoring view" src="https://github.com/user-attachments/assets/06c2aea6-9a32-4567-962a-c164aa605370" />
+
+Key features:
+
 - Attendance and attention monitoring
 - Student behavior analysis
 - Indicators of students who may need support
 
+> The dashboard shows demo data for presentation purposes.
 
+## My contribution
 
+I built the attention classification model **from scratch**, which classifies student behavior in class (reading / writing / sleeping) and reached **78% accuracy**. The results feed the attention reports shown per class session, week, and month.
 
+## Tech
 
-Built with Lovable (web interface). The deep learning models behind the analysis are developed separately as part of the thesis.
+Web interface built with Lovable. The deep learning models behind the analysis are developed separately as part of the thesis.
+
+---
+
+<div dir="rtl">
 
 ## نبذة بالعربي
 
-منصة "انتباه" تستخدم الذكاء الاصطناعي لفهم ما يحدث داخل الفصل الدراسي: الحضور والانتباه والسلوك ومؤشرات التعثر، في مكان واحد. الموقع هو الواجهة التعريفية لمشروع رسالة الماجستير الخاص بتحليل سلوك الطلاب ومراقبة الانتباه باستخدام التعلم العميق.
+منصة "انتباه" تستخدم الذكاء الاصطناعي لفهم ما يحدث داخل الفصل الدراسي: الحضور والانتباه والسلوك ومؤشرات التعثر، في مكان واحد. الموقع هو الواجهة التعريفية لمشروع الخاص بتحليل سلوك الطلاب ومراقبة الانتباه باستخدام التعلم العميق.
+
+### مساهمتي
+
+بنيت موديل تصنيف انتباه الطلاب **من الصفر** (قراءة / كتابة / نوم) وحققت دقة **78%**، وبتتحول نتايجه لتقارير الانتباه 
+
+</div>
+
+---
 
 ## Author
 
