@@ -36,7 +36,7 @@ I built the attention classification model **from scratch**, which classifies st
 
 ## Tech
 
-Web interface built with Lovable. The deep learning models behind the analysis are developed separately as part of the thesis.
+Web interface built with Lovable. The deep learning models behind the analysis are developed separately as part of the Resilience project.
 
 ---
 
@@ -44,11 +44,11 @@ Web interface built with Lovable. The deep learning models behind the analysis a
 
 ## نبذة بالعربي
 
-منصة "انتباه" تستخدم الذكاء الاصطناعي لفهم ما يحدث داخل الفصل الدراسي: الحضور والانتباه والسلوك ومؤشرات التعثر، في مكان واحد. الموقع هو الواجهة التعريفية لمشروع الخاص بتحليل سلوك الطلاب ومراقبة الانتباه باستخدام التعلم العميق.
+منصة "انتباه" تستخدم الذكاء الاصطناعي لفهم ما يحدث داخل الفصل الدراسي: الحضور والانتباه والسلوك ومؤشرات التعثر، في مكان واحد. الموقع هو الواجهة التعريفية للمشروع الخاص بتحليل سلوك الطلاب ومراقبة الانتباه باستخدام التعلم العميق.
 
 ### مساهمتي
 
-بنيت موديل تصنيف انتباه الطلاب **من الصفر** (قراءة / كتابة / نوم) وحققت دقة **78%**، وبتتحول نتايجه لتقارير الانتباه 
+بنيت موديل تصنيف انتباه الطلاب **من الصفر** (قراءة / كتابة / نوم) وحققت دقة **78%**، وبتتحول نتايجه لتقارير الانتباه لكل حصة وأسبوع وشهر.
 
 </div>
 
