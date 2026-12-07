@@ -6,7 +6,7 @@ An AI-powered platform that gives a clearer view of what happens inside the clas
 
 ## About the project
 
-ENTBAH is the web interface of my master's thesis work on AI-based classroom behavior analysis and student attention monitoring using deep learning. The website presents the platform's idea and how the analysis results can be shown to teachers.
+ENTBAH is the web interface for the classroom attention-monitoring project I built at Resilience. The project uses deep learning to analyze student behavior and attention in classroom video, and the website presents the idea and how results can be shown to teachers.
 
 ## What it shows
 
